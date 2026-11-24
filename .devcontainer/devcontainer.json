@@ -1,16 +1,17 @@
 {
-    "image": "http://ghcr.io/vbrow29/tfcb_2026:1.1.0",
-    // "build": {
-    //     "dockerfile": "./Dockerfile",
-    // },
-    "settings": {
-        "extensions.autoUpdate": false,
-        "extensions.autoCheckUpdates": false
-    },
-    "extensions": [
-        "ms-python.python",
-        "ms-toolsai.jupyter",
-        "REditorSupport.r",
-        "openai.chatgpt"
-    ],
+    "image": "ghcr.io/fredhutch/tfcb_2026:1.0.0",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "extensions.autoUpdate": false,
+                "extensions.autoCheckUpdates": false
+            },
+            "extensions": [
+                "ms-python.python",
+                "ms-toolsai.jupyter",
+                "REditorSupport.r",
+                "openai.chatgpt"
+            ]
+        }
+    }
 }
